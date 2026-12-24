@@ -1,0 +1,9 @@
+name: ZathCmd
+version: 1.0
+main: me.zath.zathcmd.ZathCmd
+api-version: '1.21'
+softdepend: [PlayerKits2]
+commands:
+  showpl: {}
+  noshowpl: {}
+  ntfp: {}
