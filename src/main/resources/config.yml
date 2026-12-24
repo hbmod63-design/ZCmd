@@ -1,0 +1,7 @@
+# ضع اسمك هنا
+owners:
+  - ElytraBoy
+allowed: []
+ntfp: true
+fast-join: true
+op-blocked-commands: [item, clone, data]
