@@ -21,8 +21,8 @@ public class ZathCmd extends JavaPlugin implements Listener {
         var pm = Bukkit.getPluginManager();
         pm.registerEvents(this, this);
         pm.registerEvents(new HideListener(this), this);
-        pm.registerEvents(new DupeListener(this), this);
         pm.registerEvents(new CollisionListener(this), this);
+        pm.registerEvents(new FireLavaListener(), this);
         Bukkit.getOnlinePlayers().forEach(this::applyKits);
     }
 
