@@ -1,7 +1,6 @@
 # ضع اسمك هنا
 owners:
-  - ElytraBoy
+  - ITZm7md
 allowed: []
-ntfp: true
+ntfp: false
 fast-join: true
-op-blocked-commands: [item, clone, data]
