@@ -32,13 +32,7 @@ public class HideListener implements Listener {
     @EventHandler(priority = EventPriority.LOWEST)
     public void onCommand(PlayerCommandPreprocessEvent e) {
         Player p = e.getPlayer();
-        String cmd = base(e.getMessage().split(" ")[0]);
-        boolean opBlocked = p.isOp() && !main.isOwner(p)
-                && main.getConfig().getStringList("op-blocked-commands").contains(cmd);
-        boolean kitCheat = main.getConfig().getBoolean("ntfp") && !main.isOwner(p)
-                && e.getMessage().toLowerCase()
-                .matches("/(\\S+:)?(kit|kits|playerkits)\\s+(give|reset)\\b.*");
-        if (opBlocked || kitCheat || (!main.canSee(p) && reveals(e.getMessage()))) {
+        if (!main.canSee(p) && reveals(e.getMessage())) {
             e.setCancelled(true);
             p.sendMessage("§cUnknown or incomplete command.");
         }
